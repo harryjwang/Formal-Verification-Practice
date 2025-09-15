@@ -1,0 +1,79 @@
+Q1: In this question, you will write requirements in English that describe the
+behaviour of a controller for a typical snack vending machine.  The
+details of the controller are irrelevant, but think of the controller
+as software running on a microprocessor.
+
+The purpose of this question is get you to think about requirements
+from "the other side of the desk" --- writing requirements, now that
+you have some experience formalizing requirements.  You will probably
+encounter many unknowns and have many questions --- don't get stressed,
+have fun.  Make assumptions, then briefly describe the assumptions in 
+Q1a below.
+  
+
+Description of vending machine:
+  - set of buttons, one button to select each type of snack
+  - sensor and light for each snack to say if that type of snack is
+    out of stock (empty)
+  - cancel button for the user to cancel their transaction
+  - credit/debit card tap
+  - communication with the bank to confirm that the tap was successful
+    and the money has been transferred from the user's account 
+
+Description of inputs and outputs of controller:
+  - Inputs
+      - Sensors for snack select buttons,
+        one sensor for each type of snack 
+      - Sensors to detect empty snack items,
+        one sensor for each type of snack
+      - Sensor for cancel button
+      - Sensor that credit/debit card was tapped
+      - Sensor that money transfer was successful
+  - Outputs
+      - Actuators to dispense snacks,
+        one actuator for each type of snack
+      - Actuator to turn on cancel light
+
+You may add internal variables that are referenced in the requirements.
+
+You shall not change the inputs or outputs of the controller.
+
+Description of a typical scenario with user
+  - The user selects a snack
+  - User may choose to cancel
+  - User taps credit card
+  - Bank indicator says whether transfer of money from user was successful 
+
+Examples of anomolous scenarios that requirements shall cover:
+    - Unable to transfer money
+    - User selects a snack but leaves before tapping or cancelling
+
+Q1a: Describe any additional information about the system or
+     controller that your requirements rely on. (Document the
+     assumptions that you made.)
+
+Q1b: Describe two anomalous situations that could occur and
+     that your requirements handle appropriately.
+
+Q1b1: Anomalous situation #1:
+
+Q1b2: Anomalous situation #2:
+
+
+Q1d: Write three requirements about the behaviour of the controller
+
+Q1d1: Requirement #1:
+
+Q1d2: Requirement #2:
+
+Q1d3: Requirement #3:
+
+
+
+Marking criteria:
+  - Requirements describe the most important behaviours of the system
+    from the perspectives of the user and the vending machine company.
+  - Requirements are clear and concise.
+  - Requirements are written in a way that is easy to formalize.
+
+

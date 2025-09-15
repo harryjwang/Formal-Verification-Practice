@@ -1,0 +1,39 @@
+
+\documentclass[11pt]{article}
+\usepackage[text={7.5in,10in},centering]{geometry}
+\RequirePackage{xcolor}
+\RequirePackage{listings}
+\RequirePackage{amsfonts}
+
+\definecolor{keywordcolor}{rgb}{0.7, 0.1, 0.1}   % red
+\definecolor{tacticcolor}{rgb}{0.0, 0.1, 0.6}    % blue
+\definecolor{commentcolor}{rgb}{0.4, 0.4, 0.4}   % grey
+\definecolor{symbolcolor}{rgb}{0.0, 0.1, 0.6}    % blue
+\definecolor{sortcolor}{rgb}{0.1, 0.5, 0.1}      % green
+\definecolor{attributecolor}{rgb}{0.7, 0.1, 0.1} % red
+
+\let\origlstlanguagefiles=\lstlanguagefiles
+\xdef\lstlanguagefiles{/home/maagaard/priv/course/ece208/priv/uwLean/ECE208/tex/defs/lstlean.tex,\origlstlanguagefiles}
+
+% set default language
+\lstset{language=lean}
+\lstset{numbers=left, numberstyle=\tiny, stepnumber=2, numbersep=5pt}
+  
+\RequirePackage{newunicodechar} % To write the definition on the next line
+\newunicodechar{∀}{\ensuremath{\forall}}
+\newunicodechar{∃}{\ensuremath{\exists}}
+\newunicodechar{→}{\ensuremath{\rightarrow}}
+\newunicodechar{↔}{\ensuremath{\leftrightarrow}}
+\newunicodechar{¬}{\ensuremath{\neg}}
+\newunicodechar{⊢}{\ensuremath{\vdash}}
+\newunicodechar{∨}{\ensuremath{\vee}}
+\newunicodechar{∧}{\ensuremath{\wedge}}
+\newunicodechar{ℕ}{\ensuremath{\mathbb{N}}}
+\newunicodechar{≥}{\ensuremath{\geq}}
+\newunicodechar{≤}{\ensuremath{\leq}}
+\newunicodechar{≠}{\ensuremath{\neq}}
+
+\begin{document}
+\lstinputlisting{Q2.lean}
+
+\end{document}
